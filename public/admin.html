@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - QuizBD</title>
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+
+<div class="container wide">
+  <div class="admin-banner">
+    <div>
+      <h1><span data-icon="shield"></span> Admin Workspace</h1>
+      <p class="muted" style="margin:0">Manage subjects, topics, 10-question banks, student accounts, and quiz attempts.</p>
+    </div>
+    <a class="btn secondary small" href="/dashboard.html"><span data-icon="layout-dashboard"></span> Student View</a>
+  </div>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="tabs" id="tabs">
+    <button data-tab="subjects" class="active"><span data-icon="layers"></span> Subjects</button>
+    <button data-tab="topics"><span data-icon="book-open"></span> Topics</button>
+    <button data-tab="questions"><span data-icon="help-circle"></span> Questions</button>
+    <button data-tab="users"><span data-icon="users"></span> Users</button>
+    <button data-tab="results"><span data-icon="bar-chart"></span> Results</button>
+  </div>
+
+  <div id="content"></div>
+</div>
+
+<footer id="footer"></footer>
+<script src="/js/axios.min.js"></script>
+<script src="/js/icons.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

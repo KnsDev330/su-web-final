@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - QuizBD</title>
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+
+<section class="page-banner">
+  <div class="page-banner-inner">
+    <div class="eyebrow"><span data-icon="info"></span> About QuizBD</div>
+    <h1>Built for Faster, Smarter Exam Revision</h1>
+    <p>QuizBD is a full-stack university quiz platform designed to make subject-by-subject self-assessment fast, clear, and rewarding.</p>
+  </div>
+</section>
+
+<!-- Mission Split -->
+<section class="section">
+  <div class="section-inner split-showcase">
+    <div>
+      <div class="eyebrow"><span data-icon="graduation-cap"></span> Our Purpose</div>
+      <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:14px;">Focused Practice Across Every Course Topic</h2>
+      <p style="color:var(--text-soft);margin-bottom:16px;">Instead of overwhelming students with giant question dumps, QuizBD organizes knowledge cleanly into <b>Subjects &rarr; Topics &rarr; 10-Question Quizzes</b>.</p>
+      <p style="color:var(--text-soft);margin-bottom:22px;">Students can sign up in seconds, take any quiz, immediately inspect every right and wrong answer, and monitor how their scores improve on their personal dashboard.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="/register.html"><span data-icon="user-plus"></span> Try a Quiz Now</a>
+        <a class="btn secondary" href="/"><span data-icon="home"></span> Back to Home</a>
+      </div>
+    </div>
+    <div class="showcase-img">
+      <img src="/images/about-team.jpg" alt="University students studying together with laptops and flashcards">
+    </div>
+  </div>
+</section>
+
+<!-- Core Features -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <div class="section-head">
+      <div class="eyebrow"><span data-icon="sparkles"></span> Platform Highlights</div>
+      <h2>Everything Included in QuizBD</h2>
+      <p>Clean separation between student learning tools and admin content management.</p>
+    </div>
+    <div class="mini-features" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+      <div class="stack-card">
+        <span class="stat-icon tone-blue" data-icon="layers"></span>
+        <h4>Subject &rarr; Topic Flow</h4>
+        <p>Browse structured subjects, pick a focused topic, and jump right into the quiz.</p>
+      </div>
+      <div class="stack-card">
+        <span class="stat-icon tone-sky" data-icon="check-circle"></span>
+        <h4>Instant Answer Review</h4>
+        <p>Every submission highlights correct choices in green and missed choices in red.</p>
+      </div>
+      <div class="stack-card">
+        <span class="stat-icon tone-teal" data-icon="bar-chart"></span>
+        <h4>Score Dashboard</h4>
+        <p>Track quiz attempts, average percentages, best scores, and recent activity.</p>
+      </div>
+      <div class="stack-card">
+        <span class="stat-icon tone-amber" data-icon="shield"></span>
+        <h4>Admin Panel</h4>
+        <p>Role-protected admin workspace to manage subjects, topics, questions, and users.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tech Stack -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-head">
+      <div class="eyebrow"><span data-icon="code"></span> Architecture</div>
+      <h2>Technology Stack</h2>
+      <p>Built with clean, standard web technologies suitable for a university full-stack project.</p>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-card">
+        <span class="stat-icon tone-blue" data-icon="globe"></span>
+        <h4>HTML, CSS &amp; Vanilla JS</h4>
+        <p>Responsive modern UI, custom SVG icons, and clean multi-page frontend structure.</p>
+      </div>
+      <div class="stack-card">
+        <span class="stat-icon tone-sky" data-icon="zap"></span>
+        <h4>Axios HTTP Client</h4>
+        <p>Handles REST API calls with automatic JWT bearer token attachment.</p>
+      </div>
+      <div class="stack-card">
+        <span class="stat-icon tone-teal" data-icon="server"></span>
+        <h4>Node.js &amp; Express 5</h4>
+        <p>Serves static assets and clean REST endpoints for auth, quizzes, and admin CRUD.</p>
+      </div>
+      <div class="stack-card">
+        <span class="stat-icon tone-amber" data-icon="database"></span>
+        <h4>MySQL &amp; mysql2</h4>
+        <p>Relational schema linking subjects, topics, questions, users, and quiz results.</p>
+      </div>
+      <div class="stack-card">
+        <span class="stat-icon tone-green" data-icon="lock"></span>
+        <h4>bcrypt Password Hashing</h4>
+        <p>Salts and hashes user passwords before storing them in the database.</p>
+      </div>
+      <div class="stack-card">
+        <span class="stat-icon tone-blue" data-icon="shield"></span>
+        <h4>JSON Web Tokens (JWT)</h4>
+        <p>Stateless authentication and role checks protecting student &amp; admin routes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="padding-top:10px">
+  <div class="section-inner">
+    <div class="cta-banner">
+      <div>
+        <h2>Want to test what you know?</h2>
+        <p>Pick a topic in Programming, Mathematics, or Science and score 10 out of 10.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn white" href="/dashboard.html"><span data-icon="play"></span> Go to Quizzes</a>
+        <a class="btn outline-white" href="/register.html"><span data-icon="user-plus"></span> Register Free</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+<script src="/js/axios.min.js"></script>
+<script src="/js/icons.js"></script>
+<script src="/js/common.js"></script>
+</body>
+</html>

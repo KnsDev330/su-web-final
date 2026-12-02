@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - QuizBD</title>
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+
+<div class="container wide">
+  <!-- Welcome Hero Banner -->
+  <section class="dash-hero">
+    <div>
+      <div class="eyebrow eyebrow-banner" style="margin-bottom:10px"><span data-icon="sparkles"></span> Student Dashboard</div>
+      <h1 id="welcome">Welcome back!</h1>
+      <p>Pick a subject below, choose a 10-question topic, and challenge yourself to beat your best score.</p>
+      <a class="btn white small" href="#quizBrowser"><span data-icon="play"></span> Browse Subjects</a>
+    </div>
+    <div class="dash-hero-img">
+      <img src="/images/trophy-celebrate.jpg" alt="Achievement trophy and progress banner">
+    </div>
+  </section>
+
+  <!-- Personal KPI Stats -->
+  <div class="stats-grid" id="myStats" style="margin-bottom:24px">
+    <div class="stat-card"><span class="stat-icon tone-blue" data-icon="file-text"></span><div><div class="stat-val" id="statAttempts">0</div><div class="stat-lbl">Quizzes Taken</div></div></div>
+    <div class="stat-card"><span class="stat-icon tone-teal" data-icon="trending-up"></span><div><div class="stat-val" id="statAvg">0%</div><div class="stat-lbl">Average Score</div></div></div>
+    <div class="stat-card"><span class="stat-icon tone-amber" data-icon="trophy"></span><div><div class="stat-val" id="statBest">0%</div><div class="stat-lbl">Best Score</div></div></div>
+    <div class="stat-card"><span class="stat-icon tone-sky" data-icon="book-open"></span><div><div class="stat-val" id="statTopics">0</div><div class="stat-lbl">Topics Practiced</div></div></div>
+  </div>
+
+  <!-- Subject / Topic Explorer -->
+  <div class="card" id="quizBrowser">
+    <div class="crumbs" id="crumbs"></div>
+    <div class="card-header">
+      <h2 id="title"><span data-icon="layers"></span> Choose a subject</h2>
+      <div id="backAction"></div>
+    </div>
+    <div class="grid" id="list"></div>
+  </div>
+
+  <!-- Results History -->
+  <div class="card">
+    <div class="card-header">
+      <h2><span data-icon="bar-chart"></span> My Quiz History</h2>
+      <span class="muted" id="resultCount"></span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Subject</th><th>Topic</th><th>Score</th><th>Performance</th><th>Date</th></tr></thead>
+        <tbody id="results"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Study Tips Section -->
+  <div class="card study-tips-card">
+    <div class="card-header">
+      <h2><span data-icon="flame"></span> Quick Study Tips</h2>
+    </div>
+    <div class="steps-grid">
+      <div class="mini-card" style="background:#fff">
+        <span class="stat-icon tone-blue" style="width:36px;height:36px" data-icon="target"></span>
+        <h4>Focus One Topic at a Time</h4>
+        <p>Complete a 10-question sprint in one sitting before moving to the next topic.</p>
+      </div>
+      <div class="mini-card" style="background:#fff">
+        <span class="stat-icon tone-teal" style="width:36px;height:36px" data-icon="check-circle"></span>
+        <h4>Always Read the Review</h4>
+        <p>After submitting, check highlighted wrong answers to lock in the right concept.</p>
+      </div>
+      <div class="mini-card" style="background:#fff">
+        <span class="stat-icon tone-amber" style="width:36px;height:36px" data-icon="award"></span>
+        <h4>Aim for 80%+</h4>
+        <p>Retake any topic where you scored under 70% until every answer clicks naturally.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer id="footer"></footer>
+<script src="/js/axios.min.js"></script>
+<script src="/js/icons.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

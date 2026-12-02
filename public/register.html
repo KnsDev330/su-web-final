@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - QuizBD</title>
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+
+<main class="auth-page">
+  <div class="auth-shell">
+    <div class="auth-visual">
+      <img src="/images/auth-portal.jpg" alt="Student portal trophy and study illustration">
+      <div class="auth-visual-content">
+        <div class="eyebrow eyebrow-visual"><span data-icon="graduation-cap"></span> Student Registration</div>
+        <h2>Start Practicing in Seconds</h2>
+        <p>Create a free student account and put your subject knowledge to the test.</p>
+        <ul class="auth-perks">
+          <li><span data-icon="check-circle"></span> Programming, Math, Science &amp; more</li>
+          <li><span data-icon="check-circle"></span> Track scores across every retake</li>
+          <li><span data-icon="check-circle"></span> Secure bcrypt-hashed accounts</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="auth-form-panel">
+      <h1>Create your account</h1>
+      <p class="sub">Join QuizBD to take quizzes and track your scores.</p>
+      <form id="form">
+        <label for="fname">Full name</label>
+        <div class="input-group">
+          <span class="input-icon" data-icon="user"></span>
+          <input id="fname" placeholder="e.g. Ayesha Siddiqua" required>
+        </div>
+
+        <label for="email">Email address</label>
+        <div class="input-group">
+          <span class="input-icon" data-icon="mail"></span>
+          <input type="email" id="email" placeholder="you@university.edu" required>
+        </div>
+
+        <label for="password">Password (min 8 characters)</label>
+        <div class="input-group">
+          <span class="input-icon" data-icon="lock"></span>
+          <input type="password" id="password" minlength="8" maxlength="72" placeholder="Create a password" required>
+          <button type="button" class="pw-toggle" id="pwToggle" aria-label="Toggle password visibility"><span data-icon="eye"></span></button>
+        </div>
+
+        <div class="error" id="error"></div>
+        <button class="btn" style="width:100%;margin-top:20px"><span data-icon="user-plus"></span> Create Account</button>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="/login.html">Sign in</a></p>
+    </div>
+  </div>
+</main>
+
+<script src="/js/axios.min.js"></script>
+<script src="/js/icons.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/register.js"></script>
+</body>
+</html>

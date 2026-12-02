@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - QuizBD</title>
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav id="nav"></nav>
+
+<!-- 1. Hero Section -->
+<section class="hero-wrap">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span data-icon="sparkles"></span> Interactive University Quiz Platform</div>
+      <h1>Master Every Subject With <span class="gradient-text">10-Question Quizzes</span></h1>
+      <p>Pick a subject, choose a focused topic, and challenge yourself with curated multiple-choice quizzes. Get instant answer reviews and track your progress on your personal dashboard.</p>
+      <div class="hero-actions" id="cta">
+        <a class="btn" href="/register.html"><span data-icon="zap"></span> Start Learning Free</a>
+        <a class="btn secondary" href="#subjects-section"><span data-icon="compass"></span> Explore Subjects</a>
+      </div>
+      <div class="hero-checks">
+        <span><span data-icon="check-circle"></span> 10 Questions / Topic</span>
+        <span><span data-icon="check-circle"></span> Instant Grading</span>
+        <span><span data-icon="check-circle"></span> Score History</span>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <div class="hero-img-frame">
+        <img src="/images/image.png" alt="Student solving interactive quiz on laptop">
+      </div>
+      <div class="float-badge top">
+        <span class="float-icon green" data-icon="check-circle"></span>
+        <div>
+          <div style="font-size:13px">Instant Review</div>
+          <div class="muted" style="font-size:11px">See right &amp; wrong answers</div>
+        </div>
+      </div>
+      <div class="float-badge bottom">
+        <span class="float-icon amber" data-icon="trophy"></span>
+        <div>
+          <div style="font-size:13px">Track Progress</div>
+          <div class="muted" style="font-size:11px">Personal score dashboard</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Live Platform Stats -->
+<div class="stats-strip">
+  <div class="stats-grid" id="publicStats">
+    <div class="stat-card"><span class="stat-icon tone-blue" data-icon="layers"></span><div><div class="stat-val" id="stSubjects">-</div><div class="stat-lbl">Subjects</div></div></div>
+    <div class="stat-card"><span class="stat-icon tone-sky" data-icon="book-open"></span><div><div class="stat-val" id="stTopics">-</div><div class="stat-lbl">Topics</div></div></div>
+    <div class="stat-card"><span class="stat-icon tone-teal" data-icon="help-circle"></span><div><div class="stat-val" id="stQuestions">-</div><div class="stat-lbl">Questions</div></div></div>
+    <div class="stat-card"><span class="stat-icon tone-amber" data-icon="trophy"></span><div><div class="stat-val" id="stAttempts">-</div><div class="stat-lbl">Quizzes Taken</div></div></div>
+  </div>
+</div>
+
+<!-- 3. Explore Subjects -->
+<section class="section" id="subjects-section">
+  <div class="section-inner">
+    <div class="section-head left">
+      <div>
+        <div class="eyebrow"><span data-icon="book-open"></span> Curriculum</div>
+        <h2>Explore Available Subjects</h2>
+        <p>Select any subject below to jump into its topics and start practicing.</p>
+      </div>
+      <a class="btn secondary small" href="/dashboard.html"><span data-icon="layout-dashboard"></span> View All in Dashboard</a>
+    </div>
+    <div class="grid" id="subjects"></div>
+  </div>
+</section>
+
+<!-- 4. How It Works -->
+<section class="section section-alt" id="how-it-works">
+  <div class="section-inner">
+    <div class="section-head">
+      <div class="eyebrow"><span data-icon="compass"></span> Simple Workflow</div>
+      <h2>How QuizBD Works in 3 Easy Steps</h2>
+      <p>Designed for quick exam prep, lab revision, and daily self-testing without clutter.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-icon tone-blue"><span data-icon="layers"></span></div>
+        <h3>Pick a Subject</h3>
+        <p>Browse core university subjects like Programming, Mathematics, Science, and more from one clean catalog.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-icon tone-sky"><span data-icon="target"></span></div>
+        <h3>Choose a Topic</h3>
+        <p>Focus on one topic at a time—like JavaScript, Algebra, or Physics—each packed with 10 curated questions.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-icon tone-teal"><span data-icon="award"></span></div>
+        <h3>Review &amp; Improve</h3>
+        <p>Submit to get your instant score, highlight right vs. wrong choices, and watch your history grow.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Feature Showcase Split -->
+<section class="section">
+  <div class="section-inner split-showcase">
+    <div class="showcase-img">
+      <img src="/images/trophy-celebrate.jpg" alt="Trophy and rising progress chart illustration">
+    </div>
+    <div>
+      <div class="eyebrow"><span data-icon="sparkles"></span> Why QuizBD</div>
+      <h2 style="font-size:clamp(26px,3vw,34px);margin-bottom:12px;">Built for Students Who Learn by Doing</h2>
+      <p class="muted" style="font-size:15px;margin-bottom:24px;">Every quiz session focuses on active recall. No distractions, secure answer checking on the server, and clear progress metrics.</p>
+      <div class="mini-features">
+        <div class="mini-card">
+          <span class="stat-icon tone-blue" style="width:38px;height:38px" data-icon="check-circle"></span>
+          <h4>Instant Answer Review</h4>
+          <p>See every correct answer alongside your choice right after submitting.</p>
+        </div>
+        <div class="mini-card">
+          <span class="stat-icon tone-teal" style="width:38px;height:38px" data-icon="trending-up"></span>
+          <h4>Personal Dashboard</h4>
+          <p>Track total attempts, average score, and best marks per topic.</p>
+        </div>
+        <div class="mini-card">
+          <span class="stat-icon tone-sky" style="width:38px;height:38px" data-icon="shield"></span>
+          <h4>Secure Server Grading</h4>
+          <p>Answers stay safely on the server with bcrypt &amp; JWT protection.</p>
+        </div>
+        <div class="mini-card">
+          <span class="stat-icon tone-amber" style="width:38px;height:38px" data-icon="graduation-cap"></span>
+          <h4>Admin Question Bank</h4>
+          <p>Instructors can add subjects, topics, and questions anytime.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Quick FAQ -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <div class="section-head">
+      <div class="eyebrow"><span data-icon="help-circle"></span> Frequently Asked</div>
+      <h2>Everything You Need to Know</h2>
+      <p>Short 10-question quizzes make it easy to check what you know in just a few minutes.</p>
+    </div>
+
+    <div class="faq-grid">
+      <div class="faq-card">
+        <h4><span data-icon="help-circle"></span> How many questions are in each quiz?</h4>
+        <p>Each topic comes with 10 focused multiple-choice questions by default, and admins can add more anytime.</p>
+      </div>
+      <div class="faq-card">
+        <h4><span data-icon="clock"></span> Can I retake a topic quiz?</h4>
+        <p>Yes! You can retake any topic as many times as you like. Every attempt is recorded on your dashboard.</p>
+      </div>
+      <div class="faq-card">
+        <h4><span data-icon="shield"></span> Are answers hidden until submission?</h4>
+        <p>Yes. The Express backend only sends questions to the browser and checks answers securely when you submit.</p>
+      </div>
+      <div class="faq-card">
+        <h4><span data-icon="users"></span> How does the admin panel work?</h4>
+        <p>Admin users get a dedicated workspace to create, edit, or delete subjects, topics, questions, and view user attempts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Bottom CTA -->
+<section class="section">
+  <div class="section-inner">
+    <div class="cta-banner">
+      <div>
+        <h2>Ready to test your knowledge?</h2>
+        <p>Create your free student account in seconds, pick a subject, and challenge yourself on any topic.</p>
+      </div>
+      <div class="cta-actions" id="ctaBottom">
+        <a class="btn white" href="/register.html"><span data-icon="user-plus"></span> Create Account</a>
+        <a class="btn outline-white" href="/about.html"><span data-icon="info"></span> Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+
+<script src="/js/axios.min.js"></script>
+<script src="/js/icons.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/home.js"></script>
+</body>
+</html>
